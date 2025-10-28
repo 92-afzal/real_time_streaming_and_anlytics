@@ -1,0 +1,4 @@
+python-dotenv==1.0.1
+pyspark==3.5.1
+faker==28.4.1
+kafka-python==2.0.2
