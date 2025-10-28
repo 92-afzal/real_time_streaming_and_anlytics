@@ -12,7 +12,7 @@ Build an end-to-end system that can:
 - Process the data with **Spark Structured Streaming**
 - Store, track, and aggregate it in **Snowflake**
 - Visualize live metrics using **Streamlit**
-
+- Deploy the Streamlit app inside Snowflake using Streamlit-in-Snowflake  
 ---
 
 ## 🧩 Architecture
@@ -217,12 +217,11 @@ st.dataframe(df)
 ## 🧠 Future Enhancements
 - Add latency metrics and alerting for anomalies  
 - Introduce a dead-letter queue for bad events  
-- Deploy the Streamlit app inside Snowflake using Streamlit-in-Snowflake  
 - Add authentication and role-based access control
 
 ---
 
 ## 🏁 Summary
-This project proves you can design and implement a **real-time data pipeline** with modern tools.  
-You’ve combined Kafka, Spark, and Snowflake to process live data and built an interactive Streamlit dashboard to visualize it — all with near-zero lag.
+This project proves I can design and implement a **real-time data pipeline** with modern tools.  
+I’ve combined Kafka, Spark, and Snowflake to process live data and built an interactive Streamlit dashboard to visualize it — all with near-zero lag.
 
